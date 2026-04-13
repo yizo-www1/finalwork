@@ -1,0 +1,21 @@
+# SRS 文件很大（几十MB），不提交
+kzg.srs
+
+# 编译产物
+*.ezkl
+
+# 密钥文件
+*.key
+
+# 证明和见证文件（可以重新生成）
+*_proof.json
+*_witness.json
+witness.json
+proof.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# ONNX 模型（可选，如果不大可以保留）
+.onnx
