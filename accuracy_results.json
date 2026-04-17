@@ -1,0 +1,26 @@
+[
+  {
+    "scheme": "A",
+    "desc": "ReLU+ReLU（基线）",
+    "mae_vs_softmax": 0.00991049,
+    "classification_agreement": 100.0
+  },
+  {
+    "scheme": "B",
+    "desc": "ReLU+Square",
+    "mae_vs_softmax": 0.03201151,
+    "classification_agreement": 99.8
+  },
+  {
+    "scheme": "C",
+    "desc": "PolySoftmax+ReLU",
+    "mae_vs_softmax": 0.00049857,
+    "classification_agreement": 100.0
+  },
+  {
+    "scheme": "D",
+    "desc": "Entmax+ReLU",
+    "mae_vs_softmax": 0.00755725,
+    "classification_agreement": 100.0
+  }
+]

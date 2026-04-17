@@ -1,0 +1,97 @@
+[
+  {
+    "scheme": "A",
+    "desc": "ReLU Attention + ReLU FFN（基线）",
+    "attn_act": "relu",
+    "ffn_act": "relu",
+    "ops": [
+      "Add",
+      "Constant",
+      "Div",
+      "Flatten",
+      "Gemm",
+      "MatMul",
+      "Relu",
+      "Transpose"
+    ],
+    "logrows": 15,
+    "constraints": 32768,
+    "setup_time": 5.14,
+    "prove_time": 6.17,
+    "verified": true
+  },
+  {
+    "scheme": "B",
+    "desc": "ReLU Attention + Square FFN",
+    "attn_act": "relu",
+    "ffn_act": "square",
+    "ops": [
+      "Add",
+      "Constant",
+      "Div",
+      "Flatten",
+      "Gemm",
+      "MatMul",
+      "Pow",
+      "Relu",
+      "Transpose"
+    ],
+    "logrows": 16,
+    "constraints": 65536,
+    "setup_time": 6.97,
+    "prove_time": 7.16,
+    "verified": true
+  },
+  {
+    "scheme": "C",
+    "desc": "PolyApprox Softmax + ReLU FFN",
+    "attn_act": "poly_softmax",
+    "ffn_act": "relu",
+    "ops": [
+      "Add",
+      "Clip",
+      "Constant",
+      "Div",
+      "Flatten",
+      "Gemm",
+      "MatMul",
+      "Pow",
+      "ReduceMax",
+      "ReduceSum",
+      "Relu",
+      "Sub",
+      "Transpose"
+    ],
+    "logrows": 16,
+    "constraints": 65536,
+    "setup_time": 10.11,
+    "prove_time": 10.78,
+    "verified": true
+  },
+  {
+    "scheme": "D",
+    "desc": "Sparse Entmax + ReLU FFN",
+    "attn_act": "entmax",
+    "ffn_act": "relu",
+    "ops": [
+      "Add",
+      "Clip",
+      "Constant",
+      "Div",
+      "Flatten",
+      "Gemm",
+      "MatMul",
+      "ReduceMax",
+      "ReduceMean",
+      "ReduceSum",
+      "Relu",
+      "Sub",
+      "Transpose"
+    ],
+    "logrows": 16,
+    "constraints": 65536,
+    "setup_time": 10.17,
+    "prove_time": 10.43,
+    "verified": true
+  }
+]

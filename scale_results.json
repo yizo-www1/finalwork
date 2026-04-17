@@ -1,0 +1,74 @@
+[
+  {
+    "exp_id": 1,
+    "embed_dim": 8,
+    "ffn_dim": 16,
+    "seq_len": 4,
+    "params": 602,
+    "logrows": 15,
+    "constraints": 32768,
+    "setup_time": 5.12,
+    "prove_time": 4.72,
+    "verified": true
+  },
+  {
+    "exp_id": 2,
+    "embed_dim": 16,
+    "ffn_dim": 32,
+    "seq_len": 4,
+    "params": 2226,
+    "logrows": 15,
+    "constraints": 32768,
+    "setup_time": 5.93,
+    "prove_time": 6.34,
+    "verified": true
+  },
+  {
+    "exp_id": 3,
+    "embed_dim": 8,
+    "ffn_dim": 16,
+    "seq_len": 8,
+    "params": 666,
+    "logrows": 15,
+    "constraints": 32768,
+    "setup_time": 7.16,
+    "prove_time": 5.68,
+    "verified": true
+  },
+  {
+    "exp_id": 4,
+    "embed_dim": 16,
+    "ffn_dim": 32,
+    "seq_len": 8,
+    "params": 2354,
+    "logrows": 15,
+    "constraints": 32768,
+    "setup_time": 7.49,
+    "prove_time": 7.55,
+    "verified": true
+  },
+  {
+    "exp_id": 5,
+    "embed_dim": 32,
+    "ffn_dim": 64,
+    "seq_len": 8,
+    "params": 8802,
+    "logrows": 16,
+    "constraints": 65536,
+    "setup_time": 15.82,
+    "prove_time": 18.28,
+    "verified": true
+  },
+  {
+    "exp_id": 6,
+    "embed_dim": 64,
+    "ffn_dim": 128,
+    "seq_len": 16,
+    "params": 35010,
+    "logrows": 18,
+    "constraints": 262144,
+    "setup_time": 55.98,
+    "prove_time": 57.45,
+    "verified": true
+  }
+]
